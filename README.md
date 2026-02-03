@@ -1,0 +1,1 @@
+This was a personal project in 2023. To recreate a simple Gym Exercise Tracking App. This project used Firebase as a database but I deactivated this feature. Therefore, when using this app, the exercises won't be saved anymore and it won't track the exercises that have been completed.
