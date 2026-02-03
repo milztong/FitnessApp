@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "249929865098",
+    "firebase_url": "https://fitnessappmilz-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "fitnessappmilz",
+    "storage_bucket": "fitnessappmilz.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249929865098:android:6f095d6e0f212cbe91da73",
+        "android_client_info": {
+          "package_name": "com.example.fitnessapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBg2RqY2BM6bSEMRXgepPH6nQymruUkL1E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249929865098:android:b1142ef91bb0c5c391da73",
+        "android_client_info": {
+          "package_name": "com.example.fitnessapp_2023"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBg2RqY2BM6bSEMRXgepPH6nQymruUkL1E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249929865098:android:ea3bba5036fdc38791da73",
+        "android_client_info": {
+          "package_name": "com.example.milz_fitnessapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBg2RqY2BM6bSEMRXgepPH6nQymruUkL1E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

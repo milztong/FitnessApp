@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FitnessApp_2023</string>
+    <string name="title_activity_workout">WorkoutActivity</string>
+    <string name="title_activity_workout_set">WorkoutSetActivity</string>
+</resources>

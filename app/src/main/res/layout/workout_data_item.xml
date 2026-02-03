@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/recCard"
+    android:layout_marginStart="12dp"
+    android:layout_marginEnd="12dp"
+    android:layout_marginHorizontal="10dp"
+    android:layout_marginVertical="10dp"
+    android:backgroundTint="@color/white"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="8dp">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tv_workoutSetItem_setDesc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tv_workoutSetItem_exerciseName"
+            android:layout_marginStart="20dp"
+            android:layout_marginBottom="12dp"
+            android:textColor="@color/black"
+            android:text="Satz:" />
+
+        <TextView
+            android:id="@+id/tv_workoutSetItem_weightDesc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginBottom="12dp"
+            android:layout_below="@id/tv_workoutSetItem_setDesc"
+            android:textColor="@color/black"
+            android:text="Gewicht:" />
+
+        <TextView
+            android:id="@+id/tv_workoutSetItem_repsDesc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_below="@id/tv_workoutSetItem_weightDesc"
+            android:textColor="@color/black"
+            android:text="Wdh.:" />
+
+        <TextView
+            android:layout_width="200dp"
+            android:layout_height="30dp"
+            android:id="@+id/tv_workoutSetItem_exerciseName"
+            android:text="Workout_Name"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="20dp"
+            />
+
+        <TextView
+            android:id="@+id/tv_workoutSetItem_setNumber"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tv_workoutSetItem_exerciseName"
+            android:layout_marginStart="44dp"
+            android:layout_marginTop="0dp"
+            android:layout_marginBottom="12dp"
+            android:layout_toEndOf="@id/tv_workoutSetItem_setDesc"
+            android:maxLines="1"
+            android:text="Satz"
+            android:textColor="@color/black"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:id="@+id/tv_workoutSetItem_weightNumber"
+            android:text="Gewicht"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:layout_below="@id/tv_workoutSetItem_setNumber"
+            android:layout_toEndOf="@id/tv_workoutSetItem_weightDesc"
+            android:layout_marginStart="20dp"
+            android:maxLines="1"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:id="@+id/tv_workoutSetItem_repsNumber"
+            android:text="Wiederholung"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:layout_below="@id/tv_workoutSetItem_weightNumber"
+            android:layout_toEndOf="@id/tv_workoutSetItem_repsDesc"
+            android:layout_marginStart="40dp"
+            android:maxLines="1"
+            android:layout_marginBottom="12dp"/>
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>
